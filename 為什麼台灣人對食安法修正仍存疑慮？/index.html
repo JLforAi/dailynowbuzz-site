@@ -58,12 +58,26 @@ footer.site{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color
 footer.site nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
 footer.site a{text-decoration:none}
 @media (max-width:640px){body{font-size:16px}article h1{font-size:26px}}
+/* 手機版漢堡選單（照 iflocus.com 的做法：三條橫線，點開變三條直線） */
+.nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;width:34px;height:26px;align-items:center;justify-content:center;background:transparent;border:none;margin-left:auto;transition:all .3s}
+.nav-hamburger span{width:26px;height:2px;background:var(--ink);border-radius:2px;transition:all .3s ease;display:block}
+.nav-hamburger.active{flex-direction:row;width:26px;height:26px}
+.nav-hamburger.active span{width:2px;height:26px;background:var(--accent)}
+@media (max-width:768px){
+header.site .wrap{flex-wrap:nowrap;min-height:64px}
+nav.cats{display:none;position:fixed;top:64px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:12px 16px;box-shadow:0 8px 24px rgba(0,0,0,.12);max-height:calc(100vh - 64px);overflow-y:auto}
+nav.cats.open{display:flex}
+nav.cats a{padding:12px 16px;font-size:16px;color:var(--ink);border-bottom:1px solid var(--line)}
+nav.cats a:last-child{border-bottom:none}
+.nav-hamburger{display:flex}
+}
 </style>
 </head>
 <body>
 <header class="site"><div class="wrap">
 <a class="brand" href="/">Daily<span>Now</span>Buzz</a>
-<nav class="cats"><a href="/category/life-trends/">生活與趨勢</a><a href="/category/health-wellness/">健康與保健</a><a href="/category/love-relationships/">愛情與關係</a><a href="/category/fitness-sports/">健身與運動</a><a href="/category/funny-relatable/">幽默與共鳴</a><a href="/category/joe-shi-shuo/">Joe師說專欄</a></nav>
+<nav class="cats" id="navMenu"><a href="/category/life-trends/">生活與趨勢</a><a href="/category/health-wellness/">健康與保健</a><a href="/category/love-relationships/">愛情與關係</a><a href="/category/fitness-sports/">健身與運動</a><a href="/category/funny-relatable/">幽默與共鳴</a><a href="/category/joe-shi-shuo/">Joe師說專欄</a></nav>
+<button class="nav-hamburger" id="navHamburger" aria-label="選單" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
 </div></header>
 <main><div class="wrap">
 <article><div class="meta"><a href="/category/life-trends/">生活與趨勢</a>　2026-10-08</div><h1>為什麼台灣人對食安法修正仍存疑慮？</h1><img class="hero" src="/wp-content/uploads/2026/10/featured-6.jpg" alt=""><div class="content"><p>你剛從菜市場回來，手裡提著剛買的鮮魚，打開包裝一看，標示只有「新鮮」二字，卻沒寫捕撈日期或產地。這種情況讓你不禁想，食安法到底保不保護到我們的餐桌？</p>
@@ -90,5 +104,10 @@ footer.site a{text-decoration:none}
 <nav><a href="/author/">About the Editor</a><a href="/editorial-policy/">Editorial Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/disclaimer/">免責聲明</a><a href="/privacy-policy-2/">隱私政策</a><a href="/contact-us/">聯絡我們</a><a href="/about-us/">關於我們</a></nav>
 <div>© 2026 DailyNowBuzz</div>
 </div></footer>
+<script>
+(function(){var b=document.getElementById('navHamburger'),m=document.getElementById('navMenu');if(!b||!m)return;
+b.addEventListener('click',function(){m.classList.toggle('open');b.classList.toggle('active');b.setAttribute('aria-expanded',m.classList.contains('open'))});
+document.addEventListener('click',function(e){if(!m.contains(e.target)&&!b.contains(e.target)){m.classList.remove('open');b.classList.remove('active');b.setAttribute('aria-expanded','false')}});})();
+</script>
 </body>
 </html>
