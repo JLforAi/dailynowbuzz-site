@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同樣幫人做晶片，為什麼台積電賺、英特爾虧？｜DailyNowBuzz</title>
+<meta name="description" content="台積電的客戶每付一百塊，扣掉成本還剩六十六塊；英特爾的晶圓代工部門，一年虧了一百零三億美元。三家公司都有錢、有技術、有工廠，結果差這麼多，答案是台積電從第一天就做的一個選擇。">
+<link rel="canonical" href="https://dailynowbuzz.com/tsmc-why-pure-foundry-wins/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="同樣幫人做晶片，為什麼台積電賺、英特爾虧？">
+<meta property="og:description" content="台積電的客戶每付一百塊，扣掉成本還剩六十六塊；英特爾的晶圓代工部門，一年虧了一百零三億美元。三家公司都有錢、有技術、有工廠，結果差這麼多，答案是台積電從第一天就做的一個選擇。">
+<meta property="og:url" content="https://dailynowbuzz.com/tsmc-why-pure-foundry-wins/">
+<meta property="og:site_name" content="DailyNowBuzz">
+<meta property="og:image" content="https://i.ytimg.com/vi/Ns3BHU_c174/hqdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="_cx5H9md1ATaRtmpzCr9dGTwrcArWUjYFVEj2zbD6PA" />
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RXCHDV3539"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RXCHDV3539');</script>
+<link rel="alternate" type="application/rss+xml" title="DailyNowBuzz" href="/feed/">
+<style>
+:root{--ink:#1d1d1f;--muted:#6b6b70;--line:#e6e6e9;--accent:#ff6b35;--bg:#fff;--soft:#faf8f6}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+header.site .wrap{display:flex;align-items:center;gap:24px;min-height:64px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.5px}
+.brand span{color:var(--accent)}
+nav.cats{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}
+nav.cats a{text-decoration:none;color:var(--muted)}
+nav.cats a:hover{color:var(--accent)}
+main{padding:32px 0 64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
+.card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;transition:box-shadow .2s}
+.card:hover{box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--soft)}
+.card .body{padding:16px 18px 20px}
+.card h2{font-size:18px;line-height:1.5;margin:6px 0 8px}
+.card p{font-size:14px;color:var(--muted);margin:0;line-height:1.7}
+.meta{font-size:13px;color:var(--muted)}
+.meta a{color:var(--accent);text-decoration:none}
+h1.page-title{font-size:28px;margin:0 0 24px}
+article{max-width:760px;margin:0 auto}
+article h1{font-size:32px;line-height:1.4;margin:8px 0 16px}
+article .hero{width:100%;border-radius:12px;margin:8px 0 24px}
+article .content img{max-width:100%;height:auto;border-radius:8px}
+article .content iframe{max-width:100%}
+article .content figure{margin:24px 0}
+article .content .wp-block-embed__wrapper,article .content .video{position:relative;padding-top:56.25%}
+article .content .wp-block-embed__wrapper iframe,article .content .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article .content h2{font-size:24px;margin:36px 0 12px}
+article .content h3{font-size:20px;margin:28px 0 10px}
+article .content blockquote{border-left:4px solid var(--accent);margin:20px 0;padding:4px 18px;color:var(--muted)}
+.related{max-width:760px;margin:48px auto 0;border-top:1px solid var(--line);padding-top:24px}
+.related ul{padding-left:20px}
+.pager{display:flex;justify-content:space-between;margin-top:36px}
+footer.site{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted);background:var(--soft)}
+footer.site nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+footer.site a{text-decoration:none}
+@media (max-width:640px){body{font-size:16px}article h1{font-size:26px}}
+/* 手機版漢堡選單（照 iflocus.com 的做法：三條橫線，點開變三條直線） */
+.nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;width:34px;height:26px;align-items:center;justify-content:center;background:transparent;border:none;margin-left:auto;transition:all .3s}
+.nav-hamburger span{width:26px;height:2px;background:var(--ink);border-radius:2px;transition:all .3s ease;display:block}
+.nav-hamburger.active{flex-direction:row;width:26px;height:26px}
+.nav-hamburger.active span{width:2px;height:26px;background:var(--accent)}
+@media (max-width:768px){
+header.site .wrap{flex-wrap:nowrap;min-height:64px}
+nav.cats{display:none;position:fixed;top:64px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:12px 16px;box-shadow:0 8px 24px rgba(0,0,0,.12);max-height:calc(100vh - 64px);overflow-y:auto}
+nav.cats.open{display:flex}
+nav.cats a{padding:12px 16px;font-size:16px;color:var(--ink);border-bottom:1px solid var(--line)}
+nav.cats a:last-child{border-bottom:none}
+.nav-hamburger{display:flex}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/">Daily<span>Now</span>Buzz</a>
+<nav class="cats" id="navMenu"><a href="/category/life-trends/">生活與趨勢</a><a href="/category/health-wellness/">健康與保健</a><a href="/category/love-relationships/">愛情與關係</a><a href="/category/fitness-sports/">健身與運動</a><a href="/category/funny-relatable/">幽默與共鳴</a><a href="/category/joe-shi-shuo/">Joe師說專欄</a></nav>
+<button class="nav-hamburger" id="navHamburger" aria-label="選單" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+</div></header>
+<main><div class="wrap">
+<article><div class="meta"><a href="/category/joe-shi-shuo/">Joe師說專欄</a>　2026-12-05</div><h1>同樣幫人做晶片，為什麼台積電賺、英特爾虧？</h1><img class="hero" src="https://i.ytimg.com/vi/Ns3BHU_c174/hqdefault.jpg" alt=""><div class="content"><figure><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Ns3BHU_c174" title="YouTube 影片" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></figure>
+
+<p><strong>答案只有一句話：只幫客戶做，不跟客戶搶。你的生意也用得上</strong></p>
+
+<p>同樣在幫別人做晶片，結果可以差多少？</p>
+
+<p>台積電今年第三季的毛利率是百分之六十六點四，客戶每付一百塊，扣掉成本還剩六十六塊。英特爾的晶圓代工部門，去年一整年虧了一百零三億美元。三星的晶圓代工，今年第二季的全球市占只有百分之五點九，台積電是七十二點五。</p>
+
+<p>三家公司都有錢，有技術，也有工廠。這篇整理自 Joe師說 長片，想講清楚一件事：台積電贏在一個很早就做好的選擇，而這個選擇，中小企業的老闆也用得上。</p>
+
+<h3>一個真實的故事：蘋果、三星、台積電</h3>
+
+<p>二〇一一年，蘋果在美國告三星抄襲 iPhone。尷尬的是，當時 iPhone 裡最重要的處理器，正是三星生產的。</p>
+
+<p>晶片交給正在跟你打官司的對手做，換成任何一位老闆都睡不著。蘋果開始找退路。台積電從二〇一一年底派出將近一百人的團隊進駐蘋果總部，先把自己的專利交給蘋果一項一項驗證，從接觸到量產花了超過兩年。</p>
+
+<p>二〇一四年，iPhone 6 的 A8 處理器，大約六成由台積電生產。隔年的 A9，三星靠著先一步做出十四奈米，又拿回一部分訂單。到了二〇一六年，台積電用獨家的封裝技術拿下 A10 的全部訂單。</p>
+
+<p>這段故事裡有兩層意思。客戶願意來，是因為你不會搶他；客戶願意留下，還是要看你的技術追不追得上。</p>
+
+<h3>第一件事：客戶買的是放心</h3>
+
+<p>台積電的年報寫得很直白：公司本身不設計，不生產，也不銷售自有品牌產品，確保不與客戶競爭。</p>
+
+<p>一顆晶片的設計，是一家公司花好幾年做出來的。設計公司最怕的不是工廠做不好，而是工廠哪天自己也做一顆，拿去跟它搶市場。三星自己賣手機，英特爾自己就是處理器大廠，它們想爭取的代工客戶，很多正好是自家的競爭對手。</p>
+
+<p>張忠謀兩年前接受《華爾街日報》專訪時說，台灣資源有限，要建立大公司就必須創造全新的商業模式，晶圓代工就是這樣來的。他一路強調的基石是成為客戶的合作夥伴。所以台積電賣的第一樣東西，其實是「你可以放心」。</p>
+
+<h3>第二件事：放心之後，規模會自己長出來</h3>
+
+<p>去年，台積電用三百零五種製程技術，幫五百三十四家客戶做了一萬兩千六百八十二種產品。產品這麼多樣，手機淡季有 AI 晶片補上，工廠可以一直維持滿載。工廠滿了，才有底氣繼續蓋，台積電今年的資本支出預算是六百億到六百四十億美元。</p>
+
+<p>這是一個會自己轉的循環：客戶越放心，訂單越多；訂單越多，工廠越滿；工廠越滿，越敢投資最先進的製程；製程越先進，客戶越離不開。</p>
+
+<p>英特爾的代工部門去年營收一百七十八億美元，來自外部客戶的只有三億多，其他幾乎都是自家的單。只做自己的生意，最貴的設備很難攤平，結果就是一年虧一百億美元。</p>
+
+<h3>第三件事：我帶啦啦隊出國，用的是同一個道理</h3>
+
+<p>我今年帶台灣的啦啦隊女孩出國工作，才真正想通這件事。我們沒有自己的球隊，女孩平常在台灣各自的舞台跳，到了海外度假村的演出與拍攝，再跟我們一起出發。</p>
+
+<p>我真正能幫上忙的位置，不是變成另一支跟大家搶人的隊伍，而是幫台灣的女孩多找一個海外舞台。客戶找我們，看重的是我們能依需求把合適的人組在一起；女孩願意跟我們出去，是因為她們知道我們不是來搶她們原本的舞台。</p>
+
+<h3>給五十歲經營者的三個問題</h3>
+
+<p>第一，我的客戶會不會覺得我是他的潛在對手？如果會，他永遠只會給你一部分的生意。</p>
+
+<p>第二，我是不是同時在演兩種角色？一邊當供應商，一邊又想自己做品牌，短期也許多賺一點，長期可能兩邊都做不大。</p>
+
+<p>第三，我能不能把「你可以放心」變成看得見的承諾？台積電把它寫進年報，守了快四十年。</p>
+
+<p>你的生意裡，有沒有一個「不做」的決定，反而讓你贏得更多？完整的分析與圖表在上面的影片裡。</p>
+
+<h3>資料來源</h3>
+
+<p>- 台積電 2026 年第三季財報新聞稿：https://pr.tsmc.com/chinese/news/3346<br>
+- TrendForce 2026 年第二季晶圓代工市占：https://www.trendforce.com/presscenter/news/20260909-13225.html<br>
+- 台積電 2025 年年報第二章：https://investor.tsmc.com/static/annualReports/2025/chinese/pdf/2025_tsmc_ar_c_ch2.pdf<br>
+- 英特爾 2025 年第四季財報：https://www.intc.com/news-events/press-releases/detail/1759<br>
+- 商業周刊〈台積電從三星手中叼走蘋果大單〉：https://www.businessweekly.com.tw/management/blog/22915<br>
+- 工商時報法說會報導：https://www.ctee.com.tw/news/20261015701496-430501</p>
+
+<p><em>本文由 Joe師說 頻道影片內容整理而成，整理與編排過程使用 AI 工具協助，內容經本人觀點審定。影片旁白為本人授權的 AI 合成聲音。</em></p></div></article><section class="related"><h2>延伸閱讀</h2><ul><li><a href="/midlife-ai-company-how-my-ai-team-works/">中年用 AI 組公司：我的 AI 團隊怎麼運作</a></li><li><a href="/taiwan-cheerleading-business-overseas/">台灣啦啦隊是一門什麼生意？</a></li><li><a href="/midlife-career-switch-what-you-carry/">45 歲以後換跑道，你最值錢的不是新技能</a></li></ul></section>
+</div></main>
+<footer class="site"><div class="wrap">
+<nav><a href="/author/">About the Editor</a><a href="/editorial-policy/">Editorial Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/disclaimer/">免責聲明</a><a href="/privacy-policy-2/">隱私政策</a><a href="/contact-us/">聯絡我們</a><a href="/about-us/">關於我們</a></nav>
+<div>© 2026 DailyNowBuzz</div>
+</div></footer>
+<script>
+(function(){var b=document.getElementById('navHamburger'),m=document.getElementById('navMenu');if(!b||!m)return;
+b.addEventListener('click',function(){m.classList.toggle('open');b.classList.toggle('active');b.setAttribute('aria-expanded',m.classList.contains('open'))});
+document.addEventListener('click',function(e){if(!m.contains(e.target)&&!b.contains(e.target)){m.classList.remove('open');b.classList.remove('active');b.setAttribute('aria-expanded','false')}});})();
+</script>
+</body>
+</html>

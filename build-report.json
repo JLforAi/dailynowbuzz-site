@@ -1,12 +1,21 @@
 {
  "wordpress_posts": 140,
- "queue_posts": 0,
+ "queue_posts": 1,
  "pages": 7,
  "categories": 6,
  "queue_notes": [
   "2026-11-13-lv01-midlife-career-switch.md：已在舊站，沿用舊文",
   "2026-11-20-lv02-taiwan-cheerleading-business.md：已在舊站，沿用舊文",
-  "2026-11-27-lv03-midlife-ai-team.md：已在舊站，沿用舊文"
+  "2026-11-27-lv03-midlife-ai-team.md：已在舊站，沿用舊文",
+  "2026-12-04-lv04-tsmc-dont-compete-with-customers.md：建成新文章 /tsmc-why-pure-foundry-wins/",
+  "2026-12-07-li-cross-border-trust.md：未到發布時間 2026-12-07T13:00:00+08:00，略過",
+  "2026-12-08-li-tokyo-dome-away-rules.md：未到發布時間 2026-12-08T13:00:00+08:00，略過",
+  "2026-12-09-li-sponsorship-stands-build-relationships.md：未到發布時間 2026-12-09T13:00:00+08:00，略過",
+  "2026-12-10-li-cheer-squad-resume.md：未到發布時間 2026-12-10T13:00:00+08:00，略過",
+  "2026-12-11-li-boss-right-to-disconnect.md：未到發布時間 2026-12-11T13:00:00+08:00，略過",
+  "2026-12-12-li-contract-clarity.md：未到發布時間 2026-12-12T13:00:00+08:00，略過",
+  "2026-12-13-li-nvidia-spacex-partnership.md：未到發布時間 2026-12-13T13:00:00+08:00，略過",
+  "2026-12-14-li-korea-japan-dream-game-6-6.md：未到發布時間 2026-12-14T13:00:00+08:00，略過"
  ],
  "removed_dead_links": [
   "/在台灣租屋會遇到的奇葩房東/ → /the-amusing-realities-of-working-from-home-what-to-expect-when-you-ditch-the-commute/",
@@ -36,6 +45,7 @@
   "/運動的重要性：揭開台灣人缺乏運動的原因/ → /the-real-reason-social-media-detoxes-can-be-a-game-changer-for-your-mental-health-and-how-to-make-them-work-for-you/"
  ],
  "post_paths": [
+  "/tsmc-why-pure-foundry-wins/",
   "/手機放不下？數位排毒的真相與實踐/",
   "/陪孩子看政治新聞的5個溝通技巧，讓家庭對話更有/",
   "/外食族也能吃得健康！實用小技巧大公開/",
