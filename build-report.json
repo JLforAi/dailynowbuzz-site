@@ -1,6 +1,6 @@
 {
  "wordpress_posts": 140,
- "queue_posts": 2,
+ "queue_posts": 3,
  "pages": 7,
  "categories": 6,
  "queue_notes": [
@@ -9,7 +9,7 @@
   "2026-11-27-lv03-midlife-ai-team.md：已在舊站，沿用舊文",
   "2026-12-04-lv04-tsmc-dont-compete-with-customers.md：建成新文章 /tsmc-why-pure-foundry-wins/",
   "2026-12-07-li-cross-border-trust.md：建成新文章 /li-cross-border-trust/",
-  "2026-12-08-li-tokyo-dome-away-rules.md：未到發布時間 2026-12-08T13:00:00+08:00，略過",
+  "2026-12-08-li-tokyo-dome-away-rules.md：建成新文章 /li-tokyo-dome-away-rules/",
   "2026-12-09-li-sponsorship-stands-build-relationships.md：未到發布時間 2026-12-09T13:00:00+08:00，略過",
   "2026-12-10-li-cheer-squad-resume.md：未到發布時間 2026-12-10T13:00:00+08:00，略過",
   "2026-12-11-li-boss-right-to-disconnect.md：未到發布時間 2026-12-11T13:00:00+08:00，略過",
@@ -45,6 +45,7 @@
   "/運動的重要性：揭開台灣人缺乏運動的原因/ → /the-real-reason-social-media-detoxes-can-be-a-game-changer-for-your-mental-health-and-how-to-make-them-work-for-you/"
  ],
  "post_paths": [
+  "/li-tokyo-dome-away-rules/",
   "/li-cross-border-trust/",
   "/tsmc-why-pure-foundry-wins/",
   "/手機放不下？數位排毒的真相與實踐/",
