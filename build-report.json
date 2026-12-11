@@ -1,6 +1,6 @@
 {
  "wordpress_posts": 140,
- "queue_posts": 6,
+ "queue_posts": 8,
  "pages": 7,
  "categories": 6,
  "queue_notes": [
@@ -13,8 +13,8 @@
   "2026-12-09-li-sponsorship-stands-build-relationships.md：建成新文章 /li-sponsorship-stands-build-relationships/",
   "2026-12-10-bts01-one-dance-two-cities.md：建成新文章 /bts01-one-dance-two-cities/",
   "2026-12-10-li-cheer-squad-resume.md：建成新文章 /li-cheer-squad-resume/",
-  "2026-12-11-li-boss-right-to-disconnect.md：未到發布時間 2026-12-11T13:00:00+08:00，略過",
-  "2026-12-11-lv05-reverse-mentoring.md：未到發布時間 2026-12-11T13:00:00+08:00，略過",
+  "2026-12-11-li-boss-right-to-disconnect.md：建成新文章 /li-boss-right-to-disconnect/",
+  "2026-12-11-lv05-reverse-mentoring.md：建成新文章 /lv05-reverse-mentoring/",
   "2026-12-12-li-contract-clarity.md：未到發布時間 2026-12-12T13:00:00+08:00，略過",
   "2026-12-13-li-nvidia-spacex-partnership.md：未到發布時間 2026-12-13T13:00:00+08:00，略過",
   "2026-12-14-li-korea-japan-dream-game-6-6.md：未到發布時間 2026-12-14T13:00:00+08:00，略過"
@@ -47,6 +47,8 @@
   "/運動的重要性：揭開台灣人缺乏運動的原因/ → /the-real-reason-social-media-detoxes-can-be-a-game-changer-for-your-mental-health-and-how-to-make-them-work-for-you/"
  ],
  "post_paths": [
+  "/li-boss-right-to-disconnect/",
+  "/lv05-reverse-mentoring/",
   "/bts01-one-dance-two-cities/",
   "/li-cheer-squad-resume/",
   "/li-sponsorship-stands-build-relationships/",
