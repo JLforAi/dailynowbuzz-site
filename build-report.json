@@ -1,6 +1,6 @@
 {
  "wordpress_posts": 140,
- "queue_posts": 8,
+ "queue_posts": 9,
  "pages": 7,
  "categories": 1,
  "queue_notes": [
@@ -15,7 +15,7 @@
   "2026-12-10-li-cheer-squad-resume.md：建成新文章 /li-cheer-squad-resume/",
   "2026-12-11-li-boss-right-to-disconnect.md：建成新文章 /li-boss-right-to-disconnect/",
   "2026-12-11-lv05-reverse-mentoring.md：建成新文章 /lv05-reverse-mentoring/",
-  "2026-12-12-li-contract-clarity.md：未到發布時間 2026-12-12T13:00:00+08:00，略過",
+  "2026-12-12-li-contract-clarity.md：建成新文章 /li-contract-clarity/",
   "2026-12-13-li-nvidia-spacex-partnership.md：未到發布時間 2026-12-13T13:00:00+08:00，略過",
   "2026-12-14-li-korea-japan-dream-game-6-6.md：未到發布時間 2026-12-14T13:00:00+08:00，略過"
  ],
@@ -47,6 +47,7 @@
   "/運動的重要性：揭開台灣人缺乏運動的原因/ → /the-real-reason-social-media-detoxes-can-be-a-game-changer-for-your-mental-health-and-how-to-make-them-work-for-you/"
  ],
  "post_paths": [
+  "/li-contract-clarity/",
   "/li-boss-right-to-disconnect/",
   "/lv05-reverse-mentoring/",
   "/bts01-one-dance-two-cities/",
@@ -196,7 +197,7 @@
   "/how-to-get-over-a-breakup-fast-10-steps-that-actually-work-💔/",
   "/30-day-beginner-workout-plan-at-home-no-equipment-needed-💪/"
  ],
- "visible_posts": 11,
+ "visible_posts": 12,
  "hidden_paths": [
   "/35℃熱浪下，台灣家庭省電降溫的十個生活小技巧/",
   "/are-you-a-night-owl-62-of-creatives-claim-to-do-their-best-work-at-night-but-what-does-it-really-mean-to-be-a-nocturnal-creative/",
