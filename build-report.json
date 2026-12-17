@@ -1,6 +1,6 @@
 {
  "wordpress_posts": 140,
- "queue_posts": 11,
+ "queue_posts": 20,
  "pages": 7,
  "categories": 1,
  "queue_notes": [
@@ -8,15 +8,24 @@
   "2026-11-20-lv02-taiwan-cheerleading-business.md：已在舊站，沿用舊文",
   "2026-11-27-lv03-midlife-ai-team.md：已在舊站，沿用舊文",
   "2026-12-04-lv04-tsmc-dont-compete-with-customers.md：建成新文章 /tsmc-why-pure-foundry-wins/",
+  "2026-12-07-li-buffett-succession.md：建成新文章 /li-buffett-succession/",
   "2026-12-07-li-cross-border-trust.md：建成新文章 /li-cross-border-trust/",
+  "2026-12-07-li-fubon-angels-theme-week.md：建成新文章 /li-fubon-angels-theme-week/",
   "2026-12-08-li-tokyo-dome-away-rules.md：建成新文章 /li-tokyo-dome-away-rules/",
+  "2026-12-09-li-buffett-kindness-compounds.md：建成新文章 /li-buffett-kindness-compounds/",
+  "2026-12-09-li-gen-z-not-becoming-managers.md：建成新文章 /li-gen-z-not-becoming-managers/",
   "2026-12-09-li-sponsorship-stands-build-relationships.md：建成新文章 /li-sponsorship-stands-build-relationships/",
   "2026-12-10-bts01-one-dance-two-cities.md：建成新文章 /bts01-one-dance-two-cities/",
   "2026-12-10-li-cheer-squad-resume.md：建成新文章 /li-cheer-squad-resume/",
+  "2026-12-10-li-luxury-sponsors-sports.md：建成新文章 /li-luxury-sponsors-sports/",
+  "2026-12-11-li-ai-agents-scope-of-authority.md：建成新文章 /li-ai-agents-scope-of-authority/",
   "2026-12-11-li-boss-right-to-disconnect.md：建成新文章 /li-boss-right-to-disconnect/",
+  "2026-12-11-li-hk-football-halftime.md：建成新文章 /li-hk-football-halftime/",
   "2026-12-11-lv05-reverse-mentoring.md：建成新文章 /lv05-reverse-mentoring/",
   "2026-12-12-li-contract-clarity.md：建成新文章 /li-contract-clarity/",
   "2026-12-13-li-nvidia-spacex-partnership.md：建成新文章 /li-nvidia-spacex-partnership/",
+  "2026-12-13-li-tesla-spacex-conflict-of-interest.md：建成新文章 /li-tesla-spacex-conflict-of-interest/",
+  "2026-12-14-li-ai-hiring-guideline.md：建成新文章 /li-ai-hiring-guideline/",
   "2026-12-14-li-korea-japan-dream-game-6-6.md：建成新文章 /li-korea-japan-dream-game-6-6/"
  ],
  "removed_dead_links": [
@@ -47,6 +56,15 @@
   "/運動的重要性：揭開台灣人缺乏運動的原因/ → /the-real-reason-social-media-detoxes-can-be-a-game-changer-for-your-mental-health-and-how-to-make-them-work-for-you/"
  ],
  "post_paths": [
+  "/li-buffett-succession/",
+  "/li-fubon-angels-theme-week/",
+  "/li-buffett-kindness-compounds/",
+  "/li-gen-z-not-becoming-managers/",
+  "/li-luxury-sponsors-sports/",
+  "/li-ai-agents-scope-of-authority/",
+  "/li-hk-football-halftime/",
+  "/li-tesla-spacex-conflict-of-interest/",
+  "/li-ai-hiring-guideline/",
   "/li-korea-japan-dream-game-6-6/",
   "/li-nvidia-spacex-partnership/",
   "/li-contract-clarity/",
@@ -199,7 +217,7 @@
   "/how-to-get-over-a-breakup-fast-10-steps-that-actually-work-💔/",
   "/30-day-beginner-workout-plan-at-home-no-equipment-needed-💪/"
  ],
- "visible_posts": 14,
+ "visible_posts": 23,
  "hidden_paths": [
   "/35℃熱浪下，台灣家庭省電降溫的十個生活小技巧/",
   "/are-you-a-night-owl-62-of-creatives-claim-to-do-their-best-work-at-night-but-what-does-it-really-mean-to-be-a-nocturnal-creative/",
