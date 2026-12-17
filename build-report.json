@@ -2,7 +2,7 @@
  "wordpress_posts": 140,
  "queue_posts": 20,
  "pages": 7,
- "categories": 1,
+ "categories": 2,
  "queue_notes": [
   "2026-11-13-lv01-midlife-career-switch.md：已在舊站，沿用舊文",
   "2026-11-20-lv02-taiwan-cheerleading-business.md：已在舊站，沿用舊文",
@@ -26,7 +26,33 @@
   "2026-12-13-li-nvidia-spacex-partnership.md：建成新文章 /li-nvidia-spacex-partnership/",
   "2026-12-13-li-tesla-spacex-conflict-of-interest.md：建成新文章 /li-tesla-spacex-conflict-of-interest/",
   "2026-12-14-li-ai-hiring-guideline.md：建成新文章 /li-ai-hiring-guideline/",
-  "2026-12-14-li-korea-japan-dream-game-6-6.md：建成新文章 /li-korea-japan-dream-game-6-6/"
+  "2026-12-14-li-korea-japan-dream-game-6-6.md：建成新文章 /li-korea-japan-dream-game-6-6/",
+  "2026-12-18-cheer-hot-01-wing-stars-korean-members.md：未到發布時間 2026-12-18T12:00:00+08:00，略過",
+  "2026-12-18-cheer-hot-02-ct-amaze-taiwan-japan.md：未到發布時間 2026-12-18T12:00:00+08:00，略過",
+  "2026-12-18-cheer-hot-03-farm-team-cheer-stage.md：未到發布時間 2026-12-18T12:00:00+08:00，略過",
+  "2026-12-18-cheer-hot-04-graduation-next-stage.md：未到發布時間 2026-12-18T12:00:00+08:00，略過"
+ ],
+ "cheer_notes": [
+  "taiwan-cheerleading-business-overseas：加入啦啦隊專區（我們的觀察）",
+  "li-cross-border-trust：加入啦啦隊專區（我們的觀察）",
+  "li-fubon-angels-theme-week：加入啦啦隊專區（我們的觀察）",
+  "li-tokyo-dome-away-rules：加入啦啦隊專區（我們的觀察）",
+  "bts01-one-dance-two-cities：加入啦啦隊專區（啦啦隊幕後）",
+  "li-cheer-squad-resume：加入啦啦隊專區（我們的觀察）",
+  "li-hk-football-halftime：加入啦啦隊專區（我們的觀察）",
+  "li-contract-clarity：加入啦啦隊專區（我們的觀察）",
+  "li-korea-japan-dream-game-6-6：加入啦啦隊專區（我們的觀察）"
+ ],
+ "cheer_paths": [
+  "/li-fubon-angels-theme-week/",
+  "/li-hk-football-halftime/",
+  "/li-korea-japan-dream-game-6-6/",
+  "/li-contract-clarity/",
+  "/bts01-one-dance-two-cities/",
+  "/li-cheer-squad-resume/",
+  "/li-tokyo-dome-away-rules/",
+  "/li-cross-border-trust/",
+  "/taiwan-cheerleading-business-overseas/"
  ],
  "removed_dead_links": [
   "/在台灣租屋會遇到的奇葩房東/ → /the-amusing-realities-of-working-from-home-what-to-expect-when-you-ditch-the-commute/",
@@ -377,6 +403,7 @@
  ],
  "category_paths": [
   "/category/joe-shi-shuo/",
+  "/category/cheer/",
   "/category/health-wellness/",
   "/category/fitness-sports/",
   "/category/funny-relatable/",
