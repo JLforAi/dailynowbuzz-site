@@ -1,6 +1,6 @@
 {
  "wordpress_posts": 140,
- "queue_posts": 20,
+ "queue_posts": 25,
  "pages": 7,
  "categories": 2,
  "queue_notes": [
@@ -27,10 +27,11 @@
   "2026-12-13-li-tesla-spacex-conflict-of-interest.md：建成新文章 /li-tesla-spacex-conflict-of-interest/",
   "2026-12-14-li-ai-hiring-guideline.md：建成新文章 /li-ai-hiring-guideline/",
   "2026-12-14-li-korea-japan-dream-game-6-6.md：建成新文章 /li-korea-japan-dream-game-6-6/",
-  "2026-12-18-cheer-hot-01-wing-stars-korean-members.md：未到發布時間 2026-12-18T12:00:00+08:00，略過",
-  "2026-12-18-cheer-hot-02-ct-amaze-taiwan-japan.md：未到發布時間 2026-12-18T12:00:00+08:00，略過",
-  "2026-12-18-cheer-hot-03-farm-team-cheer-stage.md：未到發布時間 2026-12-18T12:00:00+08:00，略過",
-  "2026-12-18-cheer-hot-04-graduation-next-stage.md：未到發布時間 2026-12-18T12:00:00+08:00，略過"
+  "2026-12-18-cheer-hot-01-wing-stars-korean-members.md：建成新文章 /cheer-hot-wing-stars-korean-members/",
+  "2026-12-18-cheer-hot-02-ct-amaze-taiwan-japan.md：建成新文章 /cheer-hot-ct-amaze-taiwan-japan/",
+  "2026-12-18-cheer-hot-03-farm-team-cheer-stage.md：建成新文章 /cheer-hot-farm-team-cheer-stage/",
+  "2026-12-18-cheer-hot-04-graduation-next-stage.md：建成新文章 /cheer-hot-graduation-next-stage/",
+  "2026-12-18-lv06-ai-makes-you-dumber.md：建成新文章 /lv06-ai-makes-you-dumber/"
  ],
  "cheer_notes": [
   "taiwan-cheerleading-business-overseas：加入啦啦隊專區（我們的觀察）",
@@ -44,6 +45,10 @@
   "li-korea-japan-dream-game-6-6：加入啦啦隊專區（我們的觀察）"
  ],
  "cheer_paths": [
+  "/cheer-hot-wing-stars-korean-members/",
+  "/cheer-hot-ct-amaze-taiwan-japan/",
+  "/cheer-hot-farm-team-cheer-stage/",
+  "/cheer-hot-graduation-next-stage/",
   "/li-fubon-angels-theme-week/",
   "/li-hk-football-halftime/",
   "/li-korea-japan-dream-game-6-6/",
@@ -82,6 +87,11 @@
   "/運動的重要性：揭開台灣人缺乏運動的原因/ → /the-real-reason-social-media-detoxes-can-be-a-game-changer-for-your-mental-health-and-how-to-make-them-work-for-you/"
  ],
  "post_paths": [
+  "/lv06-ai-makes-you-dumber/",
+  "/cheer-hot-wing-stars-korean-members/",
+  "/cheer-hot-ct-amaze-taiwan-japan/",
+  "/cheer-hot-farm-team-cheer-stage/",
+  "/cheer-hot-graduation-next-stage/",
   "/li-buffett-succession/",
   "/li-fubon-angels-theme-week/",
   "/li-buffett-kindness-compounds/",
@@ -243,7 +253,7 @@
   "/how-to-get-over-a-breakup-fast-10-steps-that-actually-work-💔/",
   "/30-day-beginner-workout-plan-at-home-no-equipment-needed-💪/"
  ],
- "visible_posts": 23,
+ "visible_posts": 28,
  "hidden_paths": [
   "/35℃熱浪下，台灣家庭省電降溫的十個生活小技巧/",
   "/are-you-a-night-owl-62-of-creatives-claim-to-do-their-best-work-at-night-but-what-does-it-really-mean-to-be-a-nocturnal-creative/",
