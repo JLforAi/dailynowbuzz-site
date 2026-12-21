@@ -1,6 +1,6 @@
 {
  "wordpress_posts": 140,
- "queue_posts": 25,
+ "queue_posts": 34,
  "pages": 7,
  "categories": 2,
  "queue_notes": [
@@ -31,7 +31,16 @@
   "2026-12-18-cheer-hot-02-ct-amaze-taiwan-japan.md：建成新文章 /cheer-hot-ct-amaze-taiwan-japan/",
   "2026-12-18-cheer-hot-03-farm-team-cheer-stage.md：建成新文章 /cheer-hot-farm-team-cheer-stage/",
   "2026-12-18-cheer-hot-04-graduation-next-stage.md：建成新文章 /cheer-hot-graduation-next-stage/",
-  "2026-12-18-lv06-ai-makes-you-dumber.md：建成新文章 /lv06-ai-makes-you-dumber/"
+  "2026-12-18-lv06-ai-makes-you-dumber.md：建成新文章 /lv06-ai-makes-you-dumber/",
+  "2026-12-21-cheer-asia-01-taiwan.md：建成新文章 /cheer-asia-taiwan/",
+  "2026-12-21-cheer-asia-02-korea.md：建成新文章 /cheer-asia-korea/",
+  "2026-12-21-cheer-asia-03-japan.md：建成新文章 /cheer-asia-japan/",
+  "2026-12-21-cheer-team-01-fubon-angels.md：建成新文章 /cheer-team-fubon-angels/",
+  "2026-12-21-cheer-team-02-dragon-beauties.md：建成新文章 /cheer-team-dragon-beauties/",
+  "2026-12-21-cheer-team-03-wing-stars.md：建成新文章 /cheer-team-wing-stars/",
+  "2026-12-21-cheer-team-04-passion-sisters.md：建成新文章 /cheer-team-passion-sisters/",
+  "2026-12-21-cheer-team-05-unigirls.md：建成新文章 /cheer-team-unigirls/",
+  "2026-12-21-cheer-team-06-rakuten-girls.md：建成新文章 /cheer-team-rakuten-girls/"
  ],
  "cheer_notes": [
   "taiwan-cheerleading-business-overseas：加入啦啦隊專區（我們的觀察）",
@@ -45,6 +54,15 @@
   "li-korea-japan-dream-game-6-6：加入啦啦隊專區（我們的觀察）"
  ],
  "cheer_paths": [
+  "/cheer-asia-taiwan/",
+  "/cheer-asia-korea/",
+  "/cheer-asia-japan/",
+  "/cheer-team-fubon-angels/",
+  "/cheer-team-dragon-beauties/",
+  "/cheer-team-wing-stars/",
+  "/cheer-team-passion-sisters/",
+  "/cheer-team-unigirls/",
+  "/cheer-team-rakuten-girls/",
   "/cheer-hot-wing-stars-korean-members/",
   "/cheer-hot-ct-amaze-taiwan-japan/",
   "/cheer-hot-farm-team-cheer-stage/",
@@ -58,6 +76,17 @@
   "/li-tokyo-dome-away-rules/",
   "/li-cross-border-trust/",
   "/taiwan-cheerleading-business-overseas/"
+ ],
+ "own_images": [
+  "cheer-asia-japan.png",
+  "cheer-asia-korea.png",
+  "cheer-asia-taiwan.png",
+  "cheer-team-dragon-beauties.png",
+  "cheer-team-fubon-angels.png",
+  "cheer-team-passion-sisters.png",
+  "cheer-team-rakuten-girls.png",
+  "cheer-team-unigirls.png",
+  "cheer-team-wing-stars.png"
  ],
  "removed_dead_links": [
   "/在台灣租屋會遇到的奇葩房東/ → /the-amusing-realities-of-working-from-home-what-to-expect-when-you-ditch-the-commute/",
@@ -87,6 +116,15 @@
   "/運動的重要性：揭開台灣人缺乏運動的原因/ → /the-real-reason-social-media-detoxes-can-be-a-game-changer-for-your-mental-health-and-how-to-make-them-work-for-you/"
  ],
  "post_paths": [
+  "/cheer-asia-taiwan/",
+  "/cheer-asia-korea/",
+  "/cheer-asia-japan/",
+  "/cheer-team-fubon-angels/",
+  "/cheer-team-dragon-beauties/",
+  "/cheer-team-wing-stars/",
+  "/cheer-team-passion-sisters/",
+  "/cheer-team-unigirls/",
+  "/cheer-team-rakuten-girls/",
   "/lv06-ai-makes-you-dumber/",
   "/cheer-hot-wing-stars-korean-members/",
   "/cheer-hot-ct-amaze-taiwan-japan/",
@@ -253,7 +291,7 @@
   "/how-to-get-over-a-breakup-fast-10-steps-that-actually-work-💔/",
   "/30-day-beginner-workout-plan-at-home-no-equipment-needed-💪/"
  ],
- "visible_posts": 28,
+ "visible_posts": 37,
  "hidden_paths": [
   "/35℃熱浪下，台灣家庭省電降溫的十個生活小技巧/",
   "/are-you-a-night-owl-62-of-creatives-claim-to-do-their-best-work-at-night-but-what-does-it-really-mean-to-be-a-nocturnal-creative/",
