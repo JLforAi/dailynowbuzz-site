@@ -1,6 +1,6 @@
 {
  "wordpress_posts": 140,
- "queue_posts": 48,
+ "queue_posts": 49,
  "pages": 7,
  "categories": 2,
  "queue_notes": [
@@ -54,7 +54,8 @@
   "2026-12-21-cheer-threads-01-heat-makeup.md：建成新文章 /cheer-threads-heat-makeup/",
   "2026-12-21-cheer-threads-02-headspin.md：建成新文章 /cheer-threads-headspin/",
   "2026-12-21-cheer-threads-03-app-vote-list.md：建成新文章 /cheer-threads-app-vote-list/",
-  "2026-12-21-cheer-threads-04-first-taiwan-movie.md：建成新文章 /cheer-threads-first-taiwan-movie/"
+  "2026-12-21-cheer-threads-04-first-taiwan-movie.md：建成新文章 /cheer-threads-first-taiwan-movie/",
+  "2026-12-25-lv07-taiwan-cheer-stage-hub.md：建成新文章 /lv07-taiwan-cheer-stage-hub/"
  ],
  "cheer_notes": [
   "taiwan-cheerleading-business-overseas：加入啦啦隊專區（我們的觀察）",
@@ -68,6 +69,7 @@
   "li-korea-japan-dream-game-6-6：加入啦啦隊專區（我們的觀察）"
  ],
  "cheer_paths": [
+  "/lv07-taiwan-cheer-stage-hub/",
   "/cheer-market-photo-calendar/",
   "/cheer-market-christmas-fan-fest/",
   "/cheer-market-seoul-fan-meetup/",
@@ -209,6 +211,7 @@
   "/運動的重要性：揭開台灣人缺乏運動的原因/ → /the-real-reason-social-media-detoxes-can-be-a-game-changer-for-your-mental-health-and-how-to-make-them-work-for-you/"
  ],
  "post_paths": [
+  "/lv07-taiwan-cheer-stage-hub/",
   "/cheer-market-photo-calendar/",
   "/cheer-market-christmas-fan-fest/",
   "/cheer-market-seoul-fan-meetup/",
@@ -398,7 +401,7 @@
   "/how-to-get-over-a-breakup-fast-10-steps-that-actually-work-💔/",
   "/30-day-beginner-workout-plan-at-home-no-equipment-needed-💪/"
  ],
- "visible_posts": 51,
+ "visible_posts": 52,
  "hidden_paths": [
   "/35℃熱浪下，台灣家庭省電降溫的十個生活小技巧/",
   "/are-you-a-night-owl-62-of-creatives-claim-to-do-their-best-work-at-night-but-what-does-it-really-mean-to-be-a-nocturnal-creative/",
